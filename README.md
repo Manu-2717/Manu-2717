@@ -1,82 +1,70 @@
-<img src="assets/banner.svg" alt="Meyank: computer vision, AI and open source, shown as a voxel world with detection boxes" width="100%">
+<div align="center">
 
-<p align="center">
-  <a href="https://meyank-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-enter_world-63e6be?style=for-the-badge&labelColor=0D1117&logo=vercel&logoColor=63e6be"></a>
-  <a href="https://github.com/Manu-2717?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOS-open_chest-74c0fc?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=74c0fc"></a>
-  <a href="https://github.com/Manu-2717?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Manu-2717?style=for-the-badge&label=PARTY&color=ffa657&labelColor=0D1117"></a>
-</p>
+# Meyank
 
-```yaml
-# vision_model.scan(player)
-player:    Meyank
-class:     builder
-training:  computer vision, in public, through Kornia
-exploring: Rust + PyO3 in Kornia-rs
-mission:   make complicated workflows easier to use
-```
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Computer+Vision+%C2%B7+PyTorch+%C2%B7+Rust;Open+source+at+kornia-rs;Local-first+AI+tools" alt="Computer Vision, PyTorch, Rust, open source at kornia-rs, local-first AI tools" />
 
-<img src="assets/inventory.svg" alt="Inventory: Python, Rust, TypeScript, React, PyTorch" width="100%">
+**I work on computer vision in Rust and build AI tools that run on your own machine.**
 
-<img src="assets/divider.svg" alt="" width="100%">
+B.Tech, Automation & Robotics · USAR, GGSIPU
 
-## 🧱 Builds detected
-
-> ### 🔐 [DropVault](https://github.com/Manu-2717/Dropvault)
-> **Save something now. Find it by meaning later.** A browser extension and local dashboard for capturing links, notes and files, then searching them with embeddings. It also extracts text from images and PDFs.
->
-> `React` `FastAPI` `PyTorch` `Chrome extension`
->
-> 🎓 **XP gained:** joining an extension, a web app and local semantic search into one workflow.
-
-> ### 🧭 [CampusPilot](https://github.com/Manu-2717/CampusPilot)
-> **Teach a browser task once, then reuse it.** It navigates a college portal, saves the steps that worked and repairs them when a selector goes stale.
->
-> `React` `TypeScript` `FastAPI` `SQLite`
->
-> 🎓 **XP gained:** keeping browser automation repeatable by validating each learned step.
-
-> ### 🧩 [FlowWeaver](https://github.com/Manu-2717/flow-weaver)
-> **Build data preparation pipelines visually.** A node canvas for cleaning, transforming and inspecting datasets, with reusable nodes and execution feedback.
->
-> `Python` `FastAPI` `React Flow` `Polars`
->
-> 🎓 **XP gained:** designing data tools around reusable operations and clear feedback.
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## ⚔️ Open source quests
-
-| World | Quest cleared |
-| --- | --- |
-| [Kornia](https://github.com/kornia/kornia) | [Align empty mask and image shapes](https://github.com/kornia/kornia/pull/5706) |
-| [Kornia](https://github.com/kornia/kornia) | [Replace generic exceptions with specific errors](https://github.com/kornia/kornia/pull/5686) |
-| [Kornia](https://github.com/kornia/kornia) | [Preserve skipped augmentation inputs](https://github.com/kornia/kornia/pull/5732) |
-| [Kornia-rs](https://github.com/kornia/kornia-rs) | [Preserve source rows in spatial padding](https://github.com/kornia/kornia-rs/pull/1193) |
-| [Kornia-rs](https://github.com/kornia/kornia-rs) | [Check algebra with the `approx` feature in CI](https://github.com/kornia/kornia-rs/pull/1236) |
-| [Kornia-rs](https://github.com/kornia/kornia-rs) | [Add u8 bicubic and Lanczos resize benchmarks](https://github.com/kornia/kornia-rs/pull/1926) |
-
-📜 [Merged pull requests](https://github.com/search?q=author%3AManu-2717+is%3Apr+is%3Amerged&type=pullrequests) · [Issues opened](https://github.com/search?q=author%3AManu-2717+is%3Aissue&type=issues)
-
-**🔭 Next biome:** how PyO3 turns Rust errors into useful Python exceptions, and how vision libraries test numerical and edge-case behavior.
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## 📡 Telemetry
-
-<details>
-<summary><strong>Open the scan logs</strong> (contributions, stats, languages, achievements)</summary>
-<br>
-
-<!-- GitHub Metrics fills these after the first successful workflow run. See METRICS_SETUP.md -->
-<p align="center"><img src="assets/metrics/contributions.svg" alt="Contribution calendar and isometric view" width="100%"></p>
-<p align="center"><img src="assets/metrics/overview.svg" alt="GitHub statistics" width="100%"></p>
-<p align="center"><img src="assets/metrics/activity.svg" alt="Languages, coding habits and recent activity" width="100%"></p>
-<p align="center"><img src="assets/metrics/achievements.svg" alt="Achievements and notable contributions" width="100%"></p>
-
-Charts come from [GitHub Metrics](https://github.com/lowlighter/metrics).
-
-</details>
+</div>
 
 ---
 
-<p align="center"><code>scan complete · if a build here helps you, I'd like to hear about it</code></p>
+### Snapshot
+
+- 🔭 **Building:** vision I/O and benchmarks in [kornia-rs](https://github.com/kornia/kornia-rs), and local-first AI apps
+- 🌱 **Learning:** Rust performance, PyO3 bindings, and deep learning with PyTorch
+- 🤝 **Open to:** collaborating on computer vision and Rust projects, and GSoC / Outreachy 2027
+- 🏫 **Community:** contributing to and organizing UFC FOSS, our college open-source club
+
+---
+
+### Featured work
+
+| Project | What it does | Stack | Technical takeaway |
+| :--- | :--- | :--- | :--- |
+| **[kornia-rs](https://github.com/kornia/kornia-rs)**<br><sub>Contributor</sub> | Added [grayscale GStreamer video reads](https://github.com/kornia/kornia-rs/pull/1199) and [u8 resize benchmarks](https://github.com/kornia/kornia-rs/pull/1926) | `Rust` `GStreamer` `Criterion` | Tightly packed frames can be borrowed straight from the buffer; padded rows need a copy |
+| **[DropVault](https://github.com/Manu-2717/Dropvault)**<br><sub>Personal project</sub> | Knowledge vault with semantic search and OCR. Models run locally; Firebase handles auth and sync | `React 19` `FastAPI` `SQLite` `Tesseract` `sentence-transformers` | Two-stage search: embedding recall, then reranking by keywords, content type and recency |
+
+---
+
+### Tech stack
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=38BDF8)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=38BDF8)
+![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=38BDF8)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square)
+
+**AI / CV & Data**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=38BDF8)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-0D1117?style=flat-square)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-0D1117?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=38BDF8)
+
+**Tools / Systems**<br>
+![GStreamer](https://img.shields.io/badge/GStreamer-0D1117?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=38BDF8)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=38BDF8)
+
+---
+
+### GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Manu-2717&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="Meyank's GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=Manu-2717&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Meyank's contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+[GitHub](https://github.com/Manu-2717) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [Email](mailto:YOUR-EMAIL) · [Portfolio](https://meyank-portfolio.vercel.app/)
+
+</div>
