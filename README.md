@@ -16,7 +16,7 @@ B.Tech, Automation & Robotics · USAR, GGSIPU
 
 -  **Building:** vision I/O and benchmarks in [kornia-rs](https://github.com/kornia/kornia-rs), and local-first AI apps
 -  **Learning:** Rust performance, PyO3 bindings, and deep learning with PyTorch
--  **Open to:** collaborating on computer vision and Rust projects, and GSoC / Outreachy 2027
+-  **Open to:** collaborating on computer vision and Rust projects.
 -  **Community:** contributing to and organizing UFC FOSS, our college open-source club
 
 ---
